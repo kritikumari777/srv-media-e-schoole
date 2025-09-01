@@ -1,0 +1,145 @@
+{  
+  "titles":{
+    "title1": "REGISTER NOW"
+  },
+  "participatingSchools": {
+    "discoverImg": [
+      {
+        "id": 1,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      },
+      {
+        "id": 2,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      },
+      {
+        "id": 3,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      },
+      {
+        "id": 4,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      },
+      {
+        "id": 5,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      },
+      {
+        "id": 6,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      },
+      {
+        "id": 7,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      },
+      {
+        "id": 8,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      },
+      {
+        "id": 9,
+        "icon": "/src/eSchoole/assets/girl-icon.svg"
+      }
+    ],
+    "cards": [
+      {
+        "id": 1,
+        "text1": "Trusted by",
+        "text2": "1 Million+",
+        "text3": "Parents"
+      },
+      {
+        "id": 2,
+        "text1": "22+",
+        "text2": "Years",
+        "text3": "of Legacy"
+      },
+      {
+        "id": 3,
+        "text1": "500+",
+        "text2": "Participating",
+        "text3": "Schools"
+      },
+      {
+        "id": 4,
+        "text1": "17 Cities",
+        "text2": "Across the",
+        "text3": "Globe"
+      }
+    ],
+    "title": "Participating Schools",
+    "icon": [
+      {
+        "id": 1,
+        "icon": "/src/eSchoole/assets/logo2.svg"
+      },
+      {
+        "id": 2,
+        "icon": "/src/eSchoole/assets/icon3.svg"
+      },
+      {
+        "id": 3,
+        "icon": "/src/eSchoole/assets/logo2.svg"
+      },
+      {
+        "id": 4,
+         "icon": "/src/eSchoole/assets/icon3.svg"
+      },
+      {
+        "id": 5,
+        "icon": "/src/eSchoole/assets/logo2.svg"
+      },
+      {
+        "id": 6,
+         "icon": "/src/eSchoole/assets/icon3.svg"
+      },
+      {
+        "id": 7,
+        "icon": "/src/eSchoole/assets/logo2.svg"
+      },
+      {
+        "id": 8,
+         "icon": "/src/eSchoole/assets/icon3.svg"
+      },
+      {
+        "id": 9,
+        "icon": "/src/eSchoole/assets/logo2.svg"
+      },
+      {
+        "id": 10,
+        "icon": "/src/eSchoole/assets/icon3.svg"
+      }
+    ]
+  },
+
+  "chooseSchools": {
+    "title": "Choose the School That Fits You Best",
+    "cards": [
+      {
+        "id": 1,
+        "image": "/src/eSchoole/assets/Mask group.svg",
+        "title": "Pre-Schools & Early Learning Centres",
+        "description": "Nurturing foundational skills for toddlers and pre-primary children."
+      },
+      {
+        "id": 2,
+        "image": "/src/eSchoole/assets/Mask group.svg",
+        "title": "K-12 CBSE Day Schools",
+        "description": "Reputed schools offering complete schooling from Kindergarten to Grade 12."
+      },
+      {
+        "id": 3,
+        "image": "/src/eSchoole/assets/Mask group.svg",
+        "title": "Heritage to New-Age Schools",
+        "description": "Time-tested schools to innovative pedagogy, tech enabled, future-ready schools"
+      },
+      {
+        "id": 4,
+        "image": "/src/eSchoole/assets/Mask group.svg",
+        "title": "International Curriculum Schools",
+        "description": "Offering IB, Cambridge, Finnish and other global curricula with a global learning environment."
+      }
+    ]
+  }
+}
+

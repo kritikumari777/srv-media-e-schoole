@@ -1,0 +1,9 @@
+.es-footer-container{
+    display: flex;
+    justify-content: center;
+    font-size: small;
+    color: #000;
+    background-color: #fff;
+    align-items: center;
+    padding: 40px 0px;
+}

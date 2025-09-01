@@ -1,0 +1,287 @@
+/* commen button  */
+.es-register-card{
+    display: flex;
+    align-items: center;
+    border: 2px solid #0a0a23;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    width: 250px;
+    height: 50px;
+    background-color: #fff;
+  }
+  .es-register-icon{
+    background: linear-gradient(135deg, #1a0847, #531394);
+    color: white;
+    font-size: 20px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+  }
+  .es-register-btn{
+    flex: 1;
+    border: none;
+    color: #0a0a23;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+/* commen button */
+/* images */
+.es-image-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .es-image-container img {
+    width: 100px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+  }
+
+  .es-image-container img:hover {
+    transform: scale(1.1);
+  }
+/* images */
+/* Trust Badge Component */
+.es-trust-badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background: transparent;
+  flex: 1;
+  position: relative;
+}
+
+.es-laurel-wreath {
+  position: relative;
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.es-leaf-left,
+.es-leaf-right {
+  position: absolute;
+  width: 60px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.es-leaf-left {
+  left: 10px;
+  transform: rotate(-15deg);
+}
+
+.es-leaf-right {
+  right: 10px;
+  transform: rotate(15deg);
+}
+
+.es-badge-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 100%;
+}
+
+.es-badge-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  position: relative;
+}
+
+.es-text1,
+.es-text3 {
+  font-size: 12px;
+  font-weight: 400;
+  color: #010E39;
+  line-height: 1.2;
+}
+
+.es-text2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0344A2;
+  line-height: 1.2;
+  margin: 1px 0;
+}
+
+/* Dotted line through text */
+.es-text-line {
+  position: absolute;
+  top: 50%;
+  left: -20px;
+  right: -20px;
+  height: 1px;
+  background: repeating-linear-gradient(
+    to right,
+    #87CEEB 0,
+    #87CEEB 4px,
+    transparent 4px,
+    transparent 8px
+  );
+  z-index: 1;
+}
+
+/* Icon Box Component */
+.es-box {
+  width: 274px;
+  height: 120px;
+  border: 1px solid #E8E7E7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  margin: 10px;
+  transition: all 0.3s ease;
+}
+
+.es-box:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+     
+  .es-image-container img {
+    width: 100px;
+    height: 250px;
+  }
+  .es-trust-badge {
+    padding: 5px;
+  }
+  
+  .es-laurel-wreath {
+    height: 80px;
+  }
+  
+  .es-leaf-left,
+  .es-leaf-right {
+    width: 20px;
+    height: 40px;
+  }
+  .es-leaf-left{
+    left: -25px;
+  }
+  .es-leaf-right {
+    right: -25px;
+  }
+  .es-text1,
+  .es-text3{
+    font-size: 10px;
+  }
+  
+  .es-text2 {
+    font-size: 16px;
+  }
+  
+  .es-box {
+    width: 200px;
+    height: 100px;
+    margin: 8px;
+  }
+}
+
+/* School Card Component */
+.es-school-card {
+  width: 250px;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  background: white;
+}
+
+.es-school-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+.es-school-card-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.es-school-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.es-school-card-overlay {
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  right: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.8) 0%,
+    rgba(0,0,0,0.6) 50%,
+    rgba(0,0,0,0.2) 100%
+  );
+  padding: 20px 10px 10px;
+  color: white;
+}
+
+.es-school-card-content {
+  text-align: left;
+}
+
+.es-school-card-title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+  line-height: 1.3;
+  color: white;
+}
+
+.es-school-card-description {
+  font-size: 0.7rem;
+  font-weight: 400;
+  line-height: 1.9rem;
+  color: white;
+  opacity: 0.95;
+}
+
+/* Responsive Design for School Cards */
+@media (max-width: 768px) {
+  .es-school-card {
+    width: 100%;
+    max-width: 150px;
+    height: 150px;
+  }
+  
+  .es-school-card-overlay {
+    padding: 30px 20px 20px;
+  }
+  
+  .es-school-card-title {
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+  }
+  
+  .es-school-card-description {
+    font-size: 0.6rem;
+  }
+  .es-register-card{
+      width: 190px;
+      height: 45px;
+  }
+}
